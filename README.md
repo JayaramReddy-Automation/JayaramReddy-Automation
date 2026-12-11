@@ -2,7 +2,7 @@
 
 ### Automation Engineer · PLC & Industrial Controls · MBA&E (HTW Berlin)
 
-📍 Berlin / Brandenburg · English (C2) · Deutsch (B2)
+📍 Berlin / Brandenburg · English (C1) · Deutsch (B2)
 
 10+ years in industrial automation: PLC programming, drives, FAT/SAT and commissioning, most recently as Technical Director at Skycatcher Labs (2017–2022). MBA&E from HTW Berlin, with a master's thesis on the cost-benefit analysis of Autonomous Mobile Robots in manufacturing.
 
@@ -32,7 +32,7 @@ Calculates ROI and payback period for AMR investments, built on my master's thes
 
 - PLC & controls: Siemens TIA Portal, STEP 7 (S7-300 to S7-1500), WinCC Flexible, Allen-Bradley, CODESYS
 - Engineering: AutoCAD Electrical, FAT/SAT, commissioning, project leadership
-- Learning now: Python, robotics (TÜV Fachkraft Robotertechnik 4.0), Beckhoff TwinCAT, EPLAN
+- Learning now: Python,Beckhoff TwinCAT, EPLAN
 
 ## Über mich
 
