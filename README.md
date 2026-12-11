@@ -14,7 +14,7 @@ Now building hands-on projects with CODESYS, Python and OPC UA.
 Sorting conveyor controlled by a state machine in Structured Text, with sensors, diverters, alarm handling and an HMI.
 - Stack: CODESYS, IEC 61131-3, Structured Text
 - Status: in progress
-- Repo: [codesys-conveyor-sorting](https://github.com/USERNAME/codesys-conveyor-sorting)
+- Repo: [codesys-conveyor-sorting] (https://github.com/JayaramReddy-Automation/codesys-conveyor-sorting)
 
 ### 📈 OPC UA Data Logger
 Reads live values from a PLC over OPC UA, saves them to a database and plots trends.
